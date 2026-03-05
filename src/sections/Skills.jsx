@@ -235,7 +235,7 @@ const Skills = () => {
           {[
             { value: 8.2, suffix: '', label: 'CGPA' },
             { value: 5, suffix: '+', label: 'Projects' },
-            { value: 2, suffix: 'nd', label: 'Year' },
+            { value: 3, suffix: 'rd', label: 'Year' },
             { value: 100, suffix: '%', label: 'Commitment' },
           ].map((stat, index) => (
             <motion.div 
