@@ -99,7 +99,7 @@ const About = () => {
                   className="text-white font-medium"
                   whileHover={{ color: '#00d4aa' }}
                 >Ashutosh Kumar</motion.span>, 
-                a 3rd-year Computer Science student at JSS Academy of Technical Education, Noida. 
+                a 4th-year Computer Science student at JSS Academy of Technical Education, Noida. 
                 I discovered programming in my first year and have been hooked ever since.
               </motion.p>
               

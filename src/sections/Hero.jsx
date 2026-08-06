@@ -131,7 +131,7 @@ const Hero = () => {
               {[
                 { num: "8.2", label: "CGPA" },
                 { num: "5+", label: "Projects" },
-                { num: "3rd", label: "Year" }
+                { num: "4th", label: "Year" }
               ].map((stat, i) => (
                 <div key={i}>
                   <div className="text-3xl font-bold text-[#00d4aa]">{stat.num}</div>
